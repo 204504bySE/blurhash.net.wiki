@@ -13,6 +13,8 @@ WarmupCount=3
 
 ## Load Image Only
 
+* 150x150 jpg (same as other benchmarks)
+
 |             Method |        Job | Platform |       Mean |     Error |   StdDev |
 |------------------- |----------- |--------- |-----------:|----------:|---------:|
 | LoadImageBenchmark | x64 .NET 5 |      X64 |   552.8 us |  25.09 us |  1.38 us |
