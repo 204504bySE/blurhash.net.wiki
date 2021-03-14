@@ -56,6 +56,7 @@ WarmupCount=3
 ## Vector
 
 * With System.Numerics.Vectors
+* Replace double → float
 * No Parallel
 
 ### BasisProvider + Float
