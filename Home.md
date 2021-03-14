@@ -1,1 +1,1 @@
-Benchmark results → [[Benchmark]]
+Benchmark results → [[Benchmarks]]
