@@ -32,7 +32,7 @@ WarmupCount=3
 ### Vanilla
 
 * Parallel.Foreach → foreach
-* remove lock statement and object
+* Remove lock statement and object
 
 |          Method |        Job | Platform |     Mean |    Error |   StdDev |
 |---------------- |----------- |--------- |---------:|---------:|---------:|
