@@ -53,6 +53,7 @@ WarmupCount=3
 ## Vector
 
 * Many changes
+* No Parallel
 
 ### BasisProvider + Float
 |          Method |        Job | Platform |     Mean |     Error |    StdDev |
