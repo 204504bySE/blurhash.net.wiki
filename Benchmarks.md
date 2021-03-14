@@ -14,9 +14,9 @@ WarmupCount=3
 
 # Results
 
-## Parallel Enabled (same as vanilla)
+## Parallel Enabled (same as the original)
 
-### Vanilla
+### Original
 
 |          Method |        Job | Platform |     Mean |     Error |    StdDev |
 |---------------- |----------- |--------- |---------:|----------:|----------:|
@@ -35,7 +35,7 @@ WarmupCount=3
 * Parallel.Foreach → foreach
 * Remove lock statement and object
 
-### Vanilla
+### Original
 
 |          Method |        Job | Platform |     Mean |    Error |   StdDev |
 |---------------- |----------- |--------- |---------:|---------:|---------:|
