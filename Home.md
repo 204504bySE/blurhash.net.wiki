@@ -1,1 +1,1 @@
-Welcome to the blurhash.net wiki!
+Benchmark result is here → [[Benchmark]]
