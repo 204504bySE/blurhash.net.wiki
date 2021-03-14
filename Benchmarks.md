@@ -1,4 +1,6 @@
 # Setup
+
+```
 BenchmarkDotNet=v0.12.1, OS=Windows 10.0.19042
 AMD Ryzen 7 5800X, 1 CPU, 16 logical and 8 physical cores
 .NET Core SDK=5.0.104
@@ -8,6 +10,7 @@ AMD Ryzen 7 5800X, 1 CPU, 16 logical and 8 physical cores
 
 Toolchain=.NET Core 5.0  IterationCount=3  LaunchCount=1
 WarmupCount=3
+```
 
 # Results
 
