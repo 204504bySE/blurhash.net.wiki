@@ -52,11 +52,10 @@ WarmupCount=3
 * Many changes
 
 ### BasisProvider + Float
-
 |          Method |        Job | Platform |     Mean |     Error |    StdDev |
 |---------------- |----------- |--------- |---------:|----------:|----------:|
-| EncodeBenchmark | x64 .NET 5 |      X64 | 2.067 ms | 0.1175 ms | 0.0064 ms |
-| EncodeBenchmark | x86 .NET 5 |      X86 | 4.243 ms | 0.0690 ms | 0.0038 ms |
+| EncodeBenchmark | x64 .NET 5 |      X64 | 2.074 ms | 0.0654 ms | 0.0036 ms |
+| EncodeBenchmark | x86 .NET 5 |      X86 | 4.210 ms | 0.0828 ms | 0.0045 ms |
 
 ## Load Image Only
 
