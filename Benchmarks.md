@@ -1,4 +1,4 @@
-## Setup
+# Setup
 BenchmarkDotNet=v0.12.1, OS=Windows 10.0.19042
 AMD Ryzen 7 5800X, 1 CPU, 16 logical and 8 physical cores
 .NET Core SDK=5.0.104
@@ -8,6 +8,10 @@ AMD Ryzen 7 5800X, 1 CPU, 16 logical and 8 physical cores
 
 Toolchain=.NET Core 5.0  IterationCount=3  LaunchCount=1
 WarmupCount=3
+
+# Results
+
+## Parallel Enabled
 
 ### Vanilla
 
@@ -23,7 +27,9 @@ WarmupCount=3
 | EncodeBenchmark | x64 .NET 5 |      X64 | 2.631 ms | 0.1761 ms | 0.0097 ms |
 | EncodeBenchmark | x86 .NET 5 |      X86 | 3.709 ms | 0.3036 ms | 0.0166 ms |
 
-### No Parallel + Float + Vectorize
+## No Parallel
+
+### BasisProvider + Float + Vector
 
 |          Method |        Job | Platform |     Mean |     Error |    StdDev |
 |---------------- |----------- |--------- |---------:|----------:|----------:|
