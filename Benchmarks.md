@@ -17,15 +17,15 @@ WarmupCount=3
 
 |          Method |        Job | Platform |     Mean |     Error |    StdDev |
 |---------------- |----------- |--------- |---------:|----------:|----------:|
-| EncodeBenchmark | x64 .NET 5 |      X64 | 3.744 ms | 0.0666 ms | 0.0036 ms |
-| EncodeBenchmark | x86 .NET 5 |      X86 | 6.916 ms | 0.6800 ms | 0.0373 ms |
+| EncodeBenchmark | x64 .NET 5 |      X64 | 3.760 ms | 0.0968 ms | 0.0053 ms |
+| EncodeBenchmark | x86 .NET 5 |      X86 | 6.855 ms | 0.4626 ms | 0.0254 ms |
 
 ### BasisProvider
 
 |          Method |        Job | Platform |     Mean |     Error |    StdDev |
 |---------------- |----------- |--------- |---------:|----------:|----------:|
-| EncodeBenchmark | x64 .NET 5 |      X64 | 2.631 ms | 0.1761 ms | 0.0097 ms |
-| EncodeBenchmark | x86 .NET 5 |      X86 | 3.709 ms | 0.3036 ms | 0.0166 ms |
+| EncodeBenchmark | x64 .NET 5 |      X64 | 2.661 ms | 0.0350 ms | 0.0019 ms |
+| EncodeBenchmark | x86 .NET 5 |      X86 | 3.661 ms | 0.2479 ms | 0.0136 ms |
 
 ## No Parallel
 
@@ -36,15 +36,15 @@ WarmupCount=3
 
 |          Method |        Job | Platform |     Mean |    Error |   StdDev |
 |---------------- |----------- |--------- |---------:|---------:|---------:|
-| EncodeBenchmark | x64 .NET 5 |      X64 | 15.88 ms | 0.424 ms | 0.023 ms |
-| EncodeBenchmark | x86 .NET 5 |      X86 | 34.94 ms | 2.511 ms | 0.138 ms |
+| EncodeBenchmark | x64 .NET 5 |      X64 | 15.92 ms | 0.048 ms | 0.003 ms |
+| EncodeBenchmark | x86 .NET 5 |      X86 | 35.22 ms | 0.858 ms | 0.047 ms |
 
 ### BasisProvider
 
 |          Method |        Job | Platform |     Mean |     Error |    StdDev |
 |---------------- |----------- |--------- |---------:|----------:|----------:|
-| EncodeBenchmark | x64 .NET 5 |      X64 | 6.727 ms | 0.0593 ms | 0.0033 ms |
-| EncodeBenchmark | x86 .NET 5 |      X86 | 8.441 ms | 0.8294 ms | 0.0455 ms |
+| EncodeBenchmark | x64 .NET 5 |      X64 | 6.619 ms | 1.5913 ms | 0.0872 ms |
+| EncodeBenchmark | x86 .NET 5 |      X86 | 8.679 ms | 0.3681 ms | 0.0202 ms |
 
 
 ## Vector
@@ -55,5 +55,5 @@ WarmupCount=3
 
 |          Method |        Job | Platform |     Mean |     Error |    StdDev |
 |---------------- |----------- |--------- |---------:|----------:|----------:|
-| EncodeBenchmark | x64 .NET 5 |      X64 | 4.448 ms | 0.2683 ms | 0.0147 ms |
-| EncodeBenchmark | x86 .NET 5 |      X86 | 8.354 ms | 0.1691 ms | 0.0093 ms |
+| EncodeBenchmark | x64 .NET 5 |      X64 | 4.529 ms | 0.8155 ms | 0.0447 ms |
+| EncodeBenchmark | x86 .NET 5 |      X86 | 8.410 ms | 0.3640 ms | 0.0200 ms |
