@@ -23,3 +23,9 @@ WarmupCount=3
 | EncodeBenchmark | x64 .NET 5 |      X64 | 2.631 ms | 0.1761 ms | 0.0097 ms |
 | EncodeBenchmark | x86 .NET 5 |      X86 | 3.709 ms | 0.3036 ms | 0.0166 ms |
 
+### No Parallel + Float + Vectorize
+
+|          Method |        Job | Platform |     Mean |     Error |    StdDev |
+|---------------- |----------- |--------- |---------:|----------:|----------:|
+| EncodeBenchmark | x64 .NET 5 |      X64 | 4.448 ms | 0.2683 ms | 0.0147 ms |
+| EncodeBenchmark | x86 .NET 5 |      X86 | 8.354 ms | 0.1691 ms | 0.0093 ms |
