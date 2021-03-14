@@ -55,7 +55,7 @@ WarmupCount=3
 
 ## Vector
 
-* Many changes
+* With System.Numerics.Vectors
 * No Parallel
 
 ### BasisProvider + Float
