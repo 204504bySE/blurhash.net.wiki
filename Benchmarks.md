@@ -11,16 +11,7 @@ WarmupCount=3
 
 # Results
 
-## Load Image Only
-
-* 150x150 jpg (same as other benchmarks)
-
-|             Method |        Job | Platform |       Mean |     Error |   StdDev |
-|------------------- |----------- |--------- |-----------:|----------:|---------:|
-| LoadImageBenchmark | x64 .NET 5 |      X64 |   552.8 us |  25.09 us |  1.38 us |
-| LoadImageBenchmark | x86 .NET 5 |      X86 |   648.3 us |   8.08 us |  0.44 us |
-
-## Parallel Enabled
+## Parallel Enabled (same as vanilla)
 
 ### Vanilla
 
@@ -66,3 +57,12 @@ WarmupCount=3
 |---------------- |----------- |--------- |---------:|----------:|----------:|
 | EncodeBenchmark | x64 .NET 5 |      X64 | 4.529 ms | 0.8155 ms | 0.0447 ms |
 | EncodeBenchmark | x86 .NET 5 |      X86 | 8.410 ms | 0.3640 ms | 0.0200 ms |
+
+## Load Image Only
+
+* 150x150 jpg (same as other benchmarks)
+
+|             Method |        Job | Platform |       Mean |     Error |   StdDev |
+|------------------- |----------- |--------- |-----------:|----------:|---------:|
+| LoadImageBenchmark | x64 .NET 5 |      X64 |   552.8 us |  25.09 us |  1.38 us |
+| LoadImageBenchmark | x86 .NET 5 |      X86 |   648.3 us |   8.08 us |  0.44 us |
