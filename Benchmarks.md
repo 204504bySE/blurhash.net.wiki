@@ -60,7 +60,7 @@ WarmupCount=3
 
 * Many changes
 
-### BasisProvider + Float + Vector
+### BasisProvider + Float
 
 |          Method |        Job | Platform |     Mean |     Error |    StdDev |
 |---------------- |----------- |--------- |---------:|----------:|----------:|
