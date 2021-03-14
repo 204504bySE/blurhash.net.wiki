@@ -55,8 +55,8 @@ WarmupCount=3
 
 |          Method |        Job | Platform |     Mean |     Error |    StdDev |
 |---------------- |----------- |--------- |---------:|----------:|----------:|
-| EncodeBenchmark | x64 .NET 5 |      X64 | 4.435 ms | 0.0494 ms | 0.0027 ms |
-| EncodeBenchmark | x86 .NET 5 |      X86 | 8.507 ms | 0.0168 ms | 0.0009 ms |
+| EncodeBenchmark | x64 .NET 5 |      X64 | 2.159 ms | 0.0309 ms | 0.0017 ms |
+| EncodeBenchmark | x86 .NET 5 |      X86 | 4.307 ms | 0.1110 ms | 0.0061 ms |
 
 ## Load Image Only
 
