@@ -35,7 +35,7 @@ WarmupCount=3
 
 ## No Parallel
 
-* Parallel.Foreach → foreach
+* Replace Parallel.Foreach → foreach
 * Remove lock statement and object
 
 ### Original
