@@ -29,15 +29,27 @@ WarmupCount=3
 
 ## No Parallel
 
-### Vanilla
-
 * Parallel.Foreach → foreach
 * Remove lock statement and object
+
+### Vanilla
 
 |          Method |        Job | Platform |     Mean |    Error |   StdDev |
 |---------------- |----------- |--------- |---------:|---------:|---------:|
 | EncodeBenchmark | x64 .NET 5 |      X64 | 15.88 ms | 0.424 ms | 0.023 ms |
 | EncodeBenchmark | x86 .NET 5 |      X86 | 34.94 ms | 2.511 ms | 0.138 ms |
+
+### BasisProvider
+
+|          Method |        Job | Platform |     Mean |     Error |    StdDev |
+|---------------- |----------- |--------- |---------:|----------:|----------:|
+| EncodeBenchmark | x64 .NET 5 |      X64 | 6.727 ms | 0.0593 ms | 0.0033 ms |
+| EncodeBenchmark | x86 .NET 5 |      X86 | 8.441 ms | 0.8294 ms | 0.0455 ms |
+
+
+## Vector
+
+* Many changes
 
 ### BasisProvider + Float + Vector
 
