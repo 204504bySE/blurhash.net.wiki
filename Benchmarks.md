@@ -12,7 +12,7 @@ Toolchain=.NET Core 5.0  IterationCount=3  LaunchCount=1
 WarmupCount=3
 ```
 
-* 150x150 jpg (same as other benchmarks)
+* 150x150px jpg
 * Converted with Blurhash.ImageSharp
 
 # Results
