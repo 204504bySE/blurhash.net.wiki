@@ -11,6 +11,13 @@ WarmupCount=3
 
 # Results
 
+## Load Image Only
+
+|             Method |        Job | Platform |       Mean |     Error |   StdDev |
+|------------------- |----------- |--------- |-----------:|----------:|---------:|
+| LoadImageBenchmark | x64 .NET 5 |      X64 |   552.8 us |  25.09 us |  1.38 us |
+| LoadImageBenchmark | x86 .NET 5 |      X86 |   648.3 us |   8.08 us |  0.44 us |
+
 ## Parallel Enabled
 
 ### Vanilla
