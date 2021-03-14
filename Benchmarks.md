@@ -12,6 +12,9 @@ Toolchain=.NET Core 5.0  IterationCount=3  LaunchCount=1
 WarmupCount=3
 ```
 
+* 150x150 jpg (same as other benchmarks)
+* Converted with Blurhash.ImageSharp
+
 # Results
 
 ## Parallel Enabled (same as the original)
@@ -61,10 +64,7 @@ WarmupCount=3
 | EncodeBenchmark | x64 .NET 5 |      X64 | 2.074 ms | 0.0654 ms | 0.0036 ms |
 | EncodeBenchmark | x86 .NET 5 |      X86 | 4.210 ms | 0.0828 ms | 0.0045 ms |
 
-## Load Image Only
-
-* Blurhash.ImageSharp
-* 150x150 jpg (same as other benchmarks)
+## Appendix: Load Image
 
 |             Method |        Job | Platform |       Mean |     Error |   StdDev |
 |------------------- |----------- |--------- |-----------:|----------:|---------:|
