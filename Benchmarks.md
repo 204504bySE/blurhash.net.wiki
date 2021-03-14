@@ -28,6 +28,8 @@ WarmupCount=3
 
 ### BasisProvider
 
+* Reduce calling Math.Cos()
+
 |          Method |        Job | Platform |     Mean |     Error |    StdDev |
 |---------------- |----------- |--------- |---------:|----------:|----------:|
 | EncodeBenchmark | x64 .NET 5 |      X64 | 2.661 ms | 0.0350 ms | 0.0019 ms |
@@ -47,6 +49,8 @@ WarmupCount=3
 
 ### BasisProvider
 
+* Reduce calling Math.Cos()
+
 |          Method |        Job | Platform |     Mean |     Error |    StdDev |
 |---------------- |----------- |--------- |---------:|----------:|----------:|
 | EncodeBenchmark | x64 .NET 5 |      X64 | 6.619 ms | 1.5913 ms | 0.0872 ms |
@@ -56,8 +60,9 @@ WarmupCount=3
 ## Vector
 
 * With System.Numerics.Vectors
-* Replace double → float
 * No Parallel
+* Reduce calling Math.Cos()
+* Replace double → float
 
 ### BasisProvider + Float
 |          Method |        Job | Platform |     Mean |     Error |    StdDev |
