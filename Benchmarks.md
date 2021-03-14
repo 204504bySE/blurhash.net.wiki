@@ -62,6 +62,7 @@ WarmupCount=3
 
 ## Load Image Only
 
+* Blurhash.ImageSharp
 * 150x150 jpg (same as other benchmarks)
 
 |             Method |        Job | Platform |       Mean |     Error |   StdDev |
