@@ -65,10 +65,11 @@ WarmupCount=3
 * Replace double → float
 
 ### BasisProvider + Float
+
 |          Method |        Job | Platform |     Mean |     Error |    StdDev |
 |---------------- |----------- |--------- |---------:|----------:|----------:|
-| EncodeBenchmark | x64 .NET 5 |      X64 | 2.064 ms | 0.0493 ms | 0.0027 ms |
-| EncodeBenchmark | x86 .NET 5 |      X86 | 4.064 ms | 0.1861 ms | 0.0102 ms |
+| EncodeBenchmark | x64 .NET 5 |      X64 | 2.101 ms | 0.0473 ms | 0.0026 ms |
+| EncodeBenchmark | x86 .NET 5 |      X86 | 4.238 ms | 0.3612 ms | 0.0198 ms |
 
 ## Appendix: Load Image
 
