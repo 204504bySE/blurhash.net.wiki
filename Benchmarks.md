@@ -62,14 +62,15 @@ WarmupCount=3
 * With System.Numerics.Vectors
 * No Parallel
 * Reduce calling Math.Cos()
+* sRGB → linear with LUT
 * Replace double → float
 
-### BasisProvider + Float
+### BasisProvider + LUT + Float
 
 |          Method |        Job | Platform |     Mean |     Error |    StdDev |
 |---------------- |----------- |--------- |---------:|----------:|----------:|
-| EncodeBenchmark | x64 .NET 5 |      X64 | 2.101 ms | 0.0473 ms | 0.0026 ms |
-| EncodeBenchmark | x86 .NET 5 |      X86 | 4.238 ms | 0.3612 ms | 0.0198 ms |
+| EncodeBenchmark | x64 .NET 5 |      X64 | 1.470 ms | 0.0528 ms | 0.0029 ms |
+| EncodeBenchmark | x86 .NET 5 |      X86 | 2.545 ms | 0.0531 ms | 0.0029 ms |
 
 ## Appendix: Load Image
 
